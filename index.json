@@ -22,6 +22,23 @@
           "vpmDependencies": {},
           "url": "https://github.com/mi-0698/batchassetrenamer/releases/download/v1.0.0/com.mi-0698.batchassetrenamer-1.0.0.zip",
           "zipSHA256": "a7bdcf0bda1e803bce215c795c1a314acaea20afbb812612b075354d23c8fa4b"
+        },
+        "1.0.1": {
+          "name": "com.mi-0698.batchassetrenamer",
+          "version": "1.0.1",
+          "displayName": "BatchAssetRenamer",
+          "description": "Unityプロジェクト内にあるアセットの名前を一括で変更できます",
+          "unity": "2022.3",
+          "license": "MIT",
+          "author": {
+            "name": "mi00",
+            "url": "https://github.com/mi-0698"
+          },
+          "keywords": [],
+          "dependencies": {},
+          "vpmDependencies": {},
+          "url": "https://github.com/mi-0698/batchassetrenamer/releases/download/v1.0.1/com.mi-0698.batchassetrenamer-1.0.1.zip",
+          "zipSHA256": "094bf13354f141942124a683d37d85e21be5d908c350d406f6439bfee839f67f"
         }
       }
     }

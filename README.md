@@ -1,6 +1,6 @@
 # BatchAssetRenamer
 
-Unity / VRChat tool package.
+Unityプロジェクト内にあるアセットの名前を一括で変更できます
 
 ## Package Info
 - **Package Name**: `com.mi-0698.batchassetrenamer`

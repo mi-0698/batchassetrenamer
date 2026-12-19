@@ -1,6 +1,6 @@
 {
   "name": "com.mi-0698.batchassetrenamer",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "displayName": "BatchAssetRenamer",
   "description": "Unityプロジェクト内にあるアセットの名前を一括で変更できます",
   "unity": "2022.3",
